@@ -23,19 +23,29 @@ Overdue receivables are a credit risk: they drive dunning (*Mahnwesen*), collect
 
 ## Result
 
-The query `ZHK_C_OpenItemAgingQry` returns the following report (key date 27.11.2026, demo data):
+The query `ZHK_C_OpenItemAgingQry` returns the following report (demo data, evaluated on 27.11.2026):
 
 | Type | Business Partner | Not Due | 1–30 | 31–60 | 61–90 | > 90 | Total Open | Overdue % |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | D | C001 Nordlicht Handel GmbH | 12,500 | 8,300 | | | | 20,800 | 39.9 % |
 | D | C002 Alpen Logistik AG | 5,600 | | | 23,800 | | 29,400 | 81.0 % |
 | D | C003 Rheinwerk Maschinenbau KG | | 15,400 | | | 47,600 | 63,000 | 100.0 % |
-| D | C004 Sonnenfeld Bio GmbH | 3,200 | | | | | 3,200 | 0.0 % |
+| D | C004 Sonnenfeld Bio GmbH | | 3,200 | | | | 3,200 | 100.0 % |
 | D | C005 Hafen Digital GmbH | 7,300 | | | | 18,700 | 26,000 | 71.9 % |
-| **D** | **Total receivables** | **28,600** | **23,700** | | **23,800** | **66,300** | **142,400** | **79.9 %** |
+| **D** | **Total receivables** | **25,400** | **26,900** | | **23,800** | **66,300** | **142,400** | **82.2 %** |
 | **K** | **Total payables** | **−8,750** | **−8,000** | | **−6,200** | **−2,350** | **−25,300** | **65.4 %** |
 
 Amounts in EUR. D = customer (*Debitor*), K = supplier (*Kreditor*). Payables are negative because they are posted on the credit side.
+Days overdue are calculated against the current system date, so the buckets shift as time passes; re-running the demo data generator resets the dates relative to today.
+
+## Screenshots
+
+| | |
+|---|---|
+| **Package in ADT** | **Open item cube (data preview)** |
+| ![Project Explorer](docs/screenshots/01-project-explorer.png) | ![Cube data preview](docs/screenshots/02-cube-data-preview.png) |
+| **Aging result per business partner** | **Analytical query source** |
+| ![Aging result](docs/screenshots/03-aging-result.png) | ![Query source](docs/screenshots/04-query-source.png) |
 
 ## Architecture
 
