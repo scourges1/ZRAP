@@ -108,10 +108,6 @@ flowchart LR
 - [ ] ABAP Unit tests with the CDS Test Double Framework
 - [ ] Phase 2: RAP business object for supplier invoice approval (*Rechnungsfreigabe*) with validations, actions, draft and a Fiori Elements UI
 
-## Documentation
-
-Step-by-step learning notes (in Moroccan Darija, with German/English technical terms) are in [`docs/`](docs/README.md).
-
 ## License
 
 [MIT](LICENSE)
