@@ -197,7 +197,7 @@ CLASS zcl_hk_fi_demo_data IMPLEMENTATION.
       ( cost_center = 'CC1000' cost_center_name = 'Verwaltung'  responsible = 'A. Becker'  category = 'A' )
       ( cost_center = 'CC2000' cost_center_name = 'Vertrieb'    responsible = 'S. Yilmaz'  category = 'S' )
       ( cost_center = 'CC3000' cost_center_name = 'Produktion'  responsible = 'M. Schulz'  category = 'P' )
-      ( cost_center = 'CC4000' cost_center_name = 'IT'          responsible = 'H. Jebrane' category = 'I' ) ).
+      ( cost_center = 'CC4000' cost_center_name = 'IT'          responsible = 'K. Weber'   category = 'I' ) ).
   ENDMETHOD.
 
 
